@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MTS Refrigeração | Climatização e Ar-Condicionado de Alto Padrão</title>
+    <meta name="description" content="Especialistas em instalação, higienização profunda, manutenção preventiva e corretiva de ar-condicionado residencial e comercial. Avaliação 5 estrelas no Google.">
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome para Ícones Técnicos e Sociais -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Configuração de Cores e Fontes Personalizadas -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            900: '#0A192F',
+                            800: '#112240',
+                            700: '#1D3557',
+                        },
+                        ice: {
+                            400: '#48CAE4',
+                            500: '#00B4D8',
+                            600: '#0096C7',
+                            50: '#F0F9FF',
+                        },
+                        surface: '#F4F7FA'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Estilos de animação e acabamento */
+        @keyframes pulse-ring {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        .whatsapp-pulse {
+            animation: pulse-ring 2.2s infinite;
+        }
+        .glass-nav {
+            background: rgba(10, 25, 47, 0.92);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .hero-pattern {
+            background-color: #0A192F;
+            background-image: radial-gradient(circle at 85% 20%, rgba(0, 180, 216, 0.18) 0%, transparent 45%),
+                              radial-gradient(circle at 15% 80%, rgba(0, 150, 199, 0.12) 0%, transparent 40%);
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-800 font-sans antialiased selection:bg-ice-500 selection:text-white">
+
+    <!-- =========================================================================
+         CONFIGURAÇÃO RÁPIDA DE CONTATO (EDITE AQUI O NÚMERO DO WHATSAPP)
+         Formato: 55 + DDD + Número (apenas dígitos, sem espaços ou traços)
+         Exemplo: 5521999999999
+    ========================================================================== -->
+    <script>
+        const CONFIG_EMPRESA = {
+            nome: "MTS Refrigeração",
+            whatsappNumero: "5521999999999", // <--- ALTERE AQUI PARA O NÚMERO REAL DA MTS REFRIGERAÇÃO
+            whatsappExibicao: "(21) 99999-9999", // <--- ALTERE AQUI PARA EXIBIÇÃO VISUAL
+            instagramUrl: "https://www.instagram.com/refrigeracaomts/",
+            instagramUser: "@refrigeracaomts",
+            googleReviewsUrl: "https://www.google.com/searchviewer/10?sca_esv=4209ef7912207ba1&udm=local&biw=2071&bih=1092&output=search&svid=CCYSESoPCg0vZy8xMXZkMzJmbWcwGAo&sa=X&ved=2ahUKEwiNiue96smYAxUKpZUCHaVgKNoQ1t4PegQIHhAK"
+        };
+    </script>
+
+    <!-- NAVBAR FIXA -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-nav border-b border-white/10 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="#inicio" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-ice-400 to-ice-600 flex items-center justify-center text-white shadow-lg shadow-ice-500/30 group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-snowflake text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="font-heading font-extrabold text-xl tracking-tight text-white block leading-none">
+                            MTS <span class="text-ice-400">Refrigeração</span>
+                        </span>
+                        <span class="text-[11px] uppercase tracking-widest text-slate-400 font-medium">Climatização Técnica</span>
+                    </div>
+                </a>
+
+                <!-- Links Desktop -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                    <a href="#inicio" class="hover:text-ice-400 transition-colors">Início</a>
+                    <a href="#servicos" class="hover:text-ice-400 transition-colors">Serviços</a>
+                    <a href="#galeria" class="hover:text-ice-400 transition-colors">Galeria</a>
+                    <a href="#avaliacoes" class="hover:text-ice-400 transition-colors">Avaliações</a>
+                    <a href="#contato" class="hover:text-ice-400 transition-colors">Contato</a>
+                </nav>
+
+                <!-- CTA Header & Mobile Button -->
+                <div class="flex items-center gap-3">
+                    <button onclick="abrirWhatsAppDireto('Olá! Gostaria de solicitar um orçamento com a MTS Refrigeração.')" 
+                            class="hidden sm:inline-flex items-center gap-2 bg-ice-500 hover:bg-ice-600 text-white font-semibold text-sm px-5 py-2.5 rounded-xl shadow-lg shadow-ice-500/25 transition-all hover:-translate-y-0.5 cursor-pointer">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>Orçamento no WhatsApp</span>
+                    </button>
+
+                    <!-- Botão Menu Mobile -->
+                    <button id="mobile-menu-btn" aria-label="Abrir Menu" class="md:hidden p-2.5 rounded-xl bg-white/10 text-white hover:bg-white/20 transition">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-800 border-b border-white/10 px-4 pt-2 pb-6 space-y-2">
+            <a href="#inicio" class="mobile-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-white/5 hover:text-ice-400 font-medium">Início</a>
+            <a href="#servicos" class="mobile-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-white/5 hover:text-ice-400 font-medium">Serviços</a>
+            <a href="#galeria" class="mobile-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-white/5 hover:text-ice-400 font-medium">Galeria de Obras</a>
+            <a href="#avaliacoes" class="mobile-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-white/5 hover:text-ice-400 font-medium">Avaliações Google</a>
+            <a href="#contato" class="mobile-link block px-4 py-3 rounded-xl text-slate-200 hover:bg-white/5 hover:text-ice-400 font-medium">Orçamento Rápido</a>
+            <div class="pt-2">
+                <button onclick="abrirWhatsAppDireto('Olá! Vim pelo site e gostaria de um orçamento.')" 
+                        class="w-full flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold py-3.5 rounded-xl shadow-lg">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span>Falar no WhatsApp Agora</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="hero-pattern pt-32 pb-20 lg:pt-40 lg:pb-28 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Conteúdo Textual -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-ice-500/15 border border-ice-400/30 text-ice-400 text-xs sm:text-sm font-semibold mb-6">
+                        <span class="flex h-2 w-2 rounded-full bg-ice-400 animate-ping"></span>
+                        <span>Especialistas em Climatização Residencial e Comercial</span>
+                    </div>
+
+                    <h1 class="font-heading font-extrabold text-3xl sm:text-5xl lg:text-[54px] text-white leading-[1.15] tracking-tight mb-6">
+                        Climatização de Alto Padrão e <span class="text-transparent bg-clip-text bg-gradient-to-r from-ice-400 to-cyan-200">Conforto Térmico</span> Garantido
+                    </h1>
+
+                    <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-8">
+                        Atendimento técnico especializado com instalação limpa dentro das normas dos fabricantes, higienização profunda bactericida e manutenção preventiva para máxima eficiência e economia de energia.
+                    </p>
+
+                    <!-- Botões CTA -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <button onclick="abrirWhatsAppDireto('Olá MTS Refrigeração! Gostaria de solicitar um orçamento de climatização.')" 
+                                class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-base px-7 py-4 rounded-2xl shadow-xl shadow-emerald-500/20 transition-all hover:-translate-y-0.5 cursor-pointer">
+                            <i class="fa-brands fa-whatsapp text-2xl"></i>
+                            <span>Solicitar Orçamento via WhatsApp</span>
+                        </button>
+
+                        <a href="#servicos" 
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 border border-white/15 text-white font-semibold text-base px-7 py-4 rounded-2xl transition-all">
+                            <span>Ver Nossos Serviços</span>
+                            <i class="fa-solid fa-arrow-down text-sm text-ice-400"></i>
+                        </a>
+                    </div>
+
+                    <!-- Selo de Confiança Rápido -->
+                    <div class="mt-10 pt-8 border-t border-white/10 flex flex-wrap items-center justify-center lg:justify-start gap-6 text-sm text-slate-300">
+                        <div class="flex items-center gap-2">
+                            <div class="flex text-amber-400 text-xs">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="font-semibold text-white">5.0 no Google</span>
+                        </div>
+                        <span class="hidden sm:inline text-white/20">|</span>
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-shield-halved text-ice-400"></i>
+                            <span>Garantia em todos os serviços</span>
+                        </div>
+                        <span class="hidden sm:inline text-white/20">|</span>
+                        <a href="https://www.instagram.com/refrigeracaomts/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 hover:text-ice-400 transition">
+                            <i class="fa-brands fa-instagram text-pink-400"></i>
+                            <span>@refrigeracaomts</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card Visual Direito (Showcase Técnico) -->
+                <div class="lg:col-span-5">
+                    <div class="relative mx-auto max-w-md lg:max-w-none">
+                        <!-- Brilho de fundo -->
+                        <div class="absolute -inset-2 bg-gradient-to-tr from-ice-500 to-cyan-300 rounded-3xl blur-2xl opacity-25"></div>
+                        
+                        <div class="relative bg-navy-800 border border-white/15 rounded-3xl p-4 shadow-2xl">
+                            <div class="relative rounded-2xl overflow-hidden aspect-[4/3]">
+                                <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=900&q=80" 
+                                     onerror="this.src='https://placehold.co/800x600/112240/00B4D8?text=MTS+Refrigeracao'"
+                                     alt="Técnico realizando instalação profissional de ar-condicionado Split" 
+                                     class="w-full h-full object-cover">
+                                <div class="absolute inset-0 bg-gradient-to-t from-navy-900/90 via-navy-900/20 to-transparent"></div>
+                                
+                                <!-- Badge Flutuante na Foto -->
+                                <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between bg-navy-900/90 backdrop-blur-md border border-white/10 p-3.5 rounded-2xl">
+                                    <div class="flex items-center gap-3">
+                                        <div class="w-10 h-10 rounded-xl bg-ice-500/20 text-ice-400 flex items-center justify-center">
+                                            <i class="fa-solid fa-temperature-arrow-down text-lg"></i>
+                                        </div>
+                                        <div>
+                                            <p class="text-white font-bold text-sm">Padrão Técnico Rigoroso</p>
+                                            <p class="text-slate-400 text-xs">Vácuo no sistema, tubulação em cobre e acabamento fino</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Mini Status Cards -->
+                            <div class="grid grid-cols-2 gap-3 mt-4">
+                                <div class="bg-navy-900/70 border border-white/10 rounded-2xl p-3.5 flex items-center gap-3">
+                                    <i class="fa-solid fa-broom text-ice-400 text-lg"></i>
+                                    <div>
+                                        <p class="text-white font-semibold text-xs">Obra Limpa</p>
+                                        <p class="text-slate-400 text-[11px]">Proteção total do ambiente</p>
+                                    </div>
+                                </div>
+                                <div class="bg-navy-900/70 border border-white/10 rounded-2xl p-3.5 flex items-center gap-3">
+                                    <i class="fa-solid fa-bolt text-amber-400 text-lg"></i>
+                                    <div>
+                                        <p class="text-white font-semibold text-xs">Tecnologia Inverter</p>
+                                        <p class="text-slate-400 text-[11px]">Especialistas multimarcas</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO DE DIFERENCIAIS / NÚMEROS -->
+    <section class="py-12 bg-surface border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Card 1 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex items-start gap-4 hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-ice-50 text-ice-600 flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-bolt-lightning text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-heading font-bold text-navy-900 text-lg">Atendimento Ágil</h3>
+                        <p class="text-slate-500 text-sm mt-1">Agendamento rápido e pontualidade rigorosa no horário combinado.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex items-start gap-4 hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-ice-50 text-ice-600 flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-award text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-heading font-bold text-navy-900 text-lg">Garantia Total</h3>
+                        <p class="text-slate-500 text-sm mt-1">Serviços executados conforme manual técnico preservando a garantia.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex items-start gap-4 hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-ice-50 text-ice-600 flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-screwdriver-wrench text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-heading font-bold text-navy-900 text-lg">Técnicos Especializados</h3>
+                        <p class="text-slate-500 text-sm mt-1">Ferramental profissional (bomba de vácuo, vacuômetro e manifold digital).</p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <a href="https://www.google.com/searchviewer/10?sca_esv=4209ef7912207ba1&udm=local&biw=2071&bih=1092&output=search&svid=CCYSESoPCg0vZy8xMXZkMzJmbWcwGAo&sa=X&ved=2ahUKEwiNiue96smYAxUKpZUCHaVgKNoQ1t4PegQIHhAK" 
+                   target="_blank" rel="noopener noreferrer"
+                   class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex items-start gap-4 hover:shadow-md hover:border-amber-300 transition group">
+                    <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-500 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-star text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-heading font-bold text-navy-900 text-lg flex items-center gap-1.5">
+                            <span>Nota 5.0 no Google</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400"></i>
+                        </h3>
+                        <p class="text-slate-500 text-sm mt-1">Reputação máxima comprovada por clientes satisfeitos.</p>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO DE SERVIÇOS -->
+    <section id="servicos" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Cabeçalho da Seção -->
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-ice-600 font-bold text-sm uppercase tracking-wider">Soluções Completas</span>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy-900 mt-2 mb-4">
+                    Nossos Serviços Especializados
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg">
+                    Do projeto de infraestrutura à manutenção preventiva periódica, cuidamos de todo o ciclo de vida do seu sistema de climatização.
+                </p>
+            </div>
+
+            <!-- Grid de 6 Serviços -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Serviço 1 -->
+                <div class="group bg-surface hover:bg-navy-900 rounded-3xl p-8 border border-slate-200/70 hover:border-navy-800 transition-all duration-300 flex flex-col justify-between shadow-sm hover:shadow-xl">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-ice-500/15 group-hover:bg-ice-500 text-ice-600 group-hover:text-white flex items-center justify-center text-2xl mb-6 transition-colors">
+                            <i class="fa-solid fa-wind"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-xl text-navy-900 group-hover:text-white mb-3 transition-colors">
+                            Instalação de Ar-Condicionado
+                        </h3>
+                        <p class="text-slate-600 group-hover:text-slate-300 text-sm leading-relaxed mb-6 transition-colors">
+                            Instalação técnica de modelos <strong>Split Hi-Wall, Inverter, Cassete e Piso-Teto</strong>. Utilizamos tubulação de cobre de qualidade, isolamento térmico blindado, processo de vácuo e acabamento impecável.
+                        </p>
+                    </div>
+                    <button onclick="solicitarServicoRapido('Instalação de Ar-Condicionado')" 
+                            class="inline-flex items-center gap-2 text-ice-600 group-hover:text-ice-400 font-bold text-sm cursor-pointer">
+                        <span>Orçar Instalação</span>
+                        <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                    </button>
+                </div>
+
+                <!-- Serviço 2 -->
+                <div class="group bg-surface hover:bg-navy-900 rounded-3xl p-8 border border-slate-200/70 hover:border-navy-800 transition-all duration-300 flex flex-col justify-between shadow-sm hover:shadow-xl">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-ice-500/15 group-hover:bg-ice-500 text-ice-600 group-hover:text-white flex items-center justify-center text-2xl mb-6 transition-colors">
+                            <i class="fa-solid fa-spray-can-sparkles"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-xl text-navy-900 group-hover:text-white mb-3 transition-colors">
+                            Higienização e Limpeza Profunda
+                        </h3>
+                        <p class="text-slate-600 group-hover:text-slate-300 text-sm leading-relaxed mb-6 transition-colors">
+                            Desmontagem de carenagem, limpeza da turbina, serpentina e bandeja com produtos bactericidas homologados pela ANVISA. Elimina ácaros, fungos, mau odor e devolve o rendimento original.
+                        </p>
+                    </div>
+                    <button onclick="solicitarServicoRapido('Higienização e Limpeza Profunda')" 
+                            class="inline-flex items-center gap-2 text-ice-600 group-hover:text-ice-400 font-bold text-sm cursor-pointer">
+                        <span>Agendar Higienização</span>
+                        <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                    </button>
+                </div>
+
+                <!-- Serviço 3 -->
+                <div class="group bg-surface hover:bg-navy-900 rounded-3xl p-8 border border-slate-200/70 hover:border-navy-800 transition-all duration-300 flex flex-col justify-between shadow-sm hover:shadow-xl">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-ice-500/15 group-hover:bg-ice-500 text-ice-600 group-hover:text-white flex items-center justify-center text-2xl mb-6 transition-colors">
+                            <i class="fa-solid fa-gears"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-xl text-navy-900 group-hover:text-white mb-3 transition-colors">
+                            Manutenção Preventiva e Corretiva
+                        </h3>
+                        <p class="text-slate-600 group-hover:text-slate-300 text-sm leading-relaxed mb-6 transition-colors">
+                            Diagnóstico preciso de falhas eletrônicas, códigos de erro, troca de capacitores, sensores, motores ventiladores e reparo em placas Inverter com agilidade e transparência.
+                        </p>
+                    </div>
+                    <button onclick="solicitarServicoRapido('Manutenção Preventiva / Corretiva')" 
+                            class="inline-flex items-center gap-2 text-ice-600 group-hover:text-ice-400 font-bold text-sm cursor-pointer">
+                        <span>Solicitar Visita Técnica</span>
+                        <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                    </button>
+                </div>
+
+                <!-- Serviço 4 -->
+                <div class="group bg-surface hover:bg-navy-900 rounded-3xl p-8 border border-slate-200/70 hover:border-navy-800 transition-all duration-300 flex flex-col justify-between shadow-sm hover:shadow-xl">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-ice-500/15 group-hover:bg-ice-500 text-ice-600 group-hover:text-white flex items-center justify-center text-2xl mb-6 transition-colors">
+                            <i class="fa-solid fa-gauge-high"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-xl text-navy-900 group-hover:text-white mb-3 transition-colors">
+                            Recarga de Gás e Estanqueidade
+                        </h3>
+                        <p class="text-slate-600 group-hover:text-slate-300 text-sm leading-relaxed mb-6 transition-colors">
+                            Identificação e eliminação de microvazamentos com pressurização por nitrogênio e carga exata de fluido refrigerante (<strong>R410A, R32 e R22</strong>) utilizando balança de precisão.
+                        </p>
+                    </div>
+                    <button onclick="solicitarServicoRapido('Recarga de Gás / Teste de Vazamento')" 
+                            class="inline-flex items-center gap-2 text-ice-600 group-hover:text-ice-400 font-bold text-sm cursor-pointer">
+                        <span>Consultar Valor</span>
+                        <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                    </button>
+                </div>
+
+                <!-- Serviço 5 -->
+                <div class="group bg-surface hover:bg-navy-900 rounded-3xl p-8 border border-slate-200/70 hover:border-navy-800 transition-all duration-300 flex flex-col justify-between shadow-sm hover:shadow-xl">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-ice-500/15 group-hover:bg-ice-500 text-ice-600 group-hover:text-white flex items-center justify-center text-2xl mb-6 transition-colors">
+                            <i class="fa-solid fa-compass-drafting"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-xl text-navy-900 group-hover:text-white mb-3 transition-colors">
+                            Infraestrutura e Pré-Instalação
+                        </h3>
+                        <p class="text-slate-600 group-hover:text-slate-300 text-sm leading-relaxed mb-6 transition-colors">
+                            Passagem de tubulação de cobre embutida em alvenaria ou drywall, drenos e pontos elétricos durante obras e reformas para um visual 100% clean sem canaletas aparentes.
+                        </p>
+                    </div>
+                    <button onclick="solicitarServicoRapido('Infraestrutura / Pré-Instalação em Obra')" 
+                            class="inline-flex items-center gap-2 text-ice-600 group-hover:text-ice-400 font-bold text-sm cursor-pointer">
+                        <span>Orçar Projeto</span>
+                        <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                    </button>
+                </div>
+
+                <!-- Serviço 6 -->
+                <div class="group bg-surface hover:bg-navy-900 rounded-3xl p-8 border border-slate-200/70 hover:border-navy-800 transition-all duration-300 flex flex-col justify-between shadow-sm hover:shadow-xl">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-ice-500/15 group-hover:bg-ice-500 text-ice-600 group-hover:text-white flex items-center justify-center text-2xl mb-6 transition-colors">
+                            <i class="fa-solid fa-file-contract"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-xl text-navy-900 group-hover:text-white mb-3 transition-colors">
+                            Contratos de Manutenção (PMOC)
+                        </h3>
+                        <p class="text-slate-600 group-hover:text-slate-300 text-sm leading-relaxed mb-6 transition-colors">
+                            Planos periódicos de manutenção preventiva para escritórios, lojas, clínicas, academias e condomínios, garantindo ar puro, economia de energia e conformidade legal.
+                        </p>
+                    </div>
+                    <button onclick="solicitarServicoRapido('Contrato de Manutenção / PMOC Empresarial')" 
+                            class="inline-flex items-center gap-2 text-ice-600 group-hover:text-ice-400 font-bold text-sm cursor-pointer">
+                        <span>Solicitar Proposta Comercial</span>
+                        <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERIA DE SERVIÇOS REALIZADOS (PORTFÓLIO) -->
+    <section id="galeria" class="py-20 lg:py-28 bg-surface border-y border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+                <div>
+                    <span class="text-ice-600 font-bold text-sm uppercase tracking-wider">Nosso Padrão de Entrega</span>
+                    <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy-900 mt-2">
+                        Serviços Realizados na Prática
+                    </h2>
+                </div>
+
+                <!-- Botões de Filtro -->
+                <div class="flex flex-wrap gap-2" id="gallery-filters">
+                    <button data-filter="todos" class="filter-btn active px-5 py-2.5 rounded-xl text-sm font-semibold bg-navy-900 text-white shadow-md transition cursor-pointer">
+                        Todos
+                    </button>
+                    <button data-filter="instalacao" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold bg-white text-slate-600 hover:bg-slate-100 border border-slate-200 transition cursor-pointer">
+                        Instalação
+                    </button>
+                    <button data-filter="higienizacao" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold bg-white text-slate-600 hover:bg-slate-100 border border-slate-200 transition cursor-pointer">
+                        Higienização
+                    </button>
+                    <button data-filter="manutencao" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold bg-white text-slate-600 hover:bg-slate-100 border border-slate-200 transition cursor-pointer">
+                        Manutenção
+                    </button>
+                </div>
+            </div>
+
+            <!-- Grid da Galeria -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="gallery-grid">
+                
+                <!-- Item 1 -->
+                <div class="gallery-item group relative bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200/60 cursor-pointer"
+                     data-category="instalacao"
+                     onclick="abrirModalGaleria(this)">
+                    <div class="aspect-[4/3] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1631545806609-35d4ae442431?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.src='https://placehold.co/800x600/0A192F/FFFFFF?text=Instalacao+Split+Inverter'"
+                             alt="Instalação Split Inverter Residencial" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <span class="inline-block px-3 py-1 rounded-lg bg-ice-50 text-ice-600 text-xs font-bold uppercase mb-2">Instalação</span>
+                        <h3 class="font-heading font-bold text-navy-900 text-base">Split Hi-Wall Inverter 12.000 BTUs</h3>
+                        <p class="text-slate-500 text-xs mt-1">Instalação padrão fabricante com tubulação de cobre, vácuo digital e acabamento limpo.</p>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="gallery-item group relative bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200/60 cursor-pointer"
+                     data-category="higienizacao"
+                     onclick="abrirModalGaleria(this)">
+                    <div class="aspect-[4/3] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.src='https://placehold.co/800x600/0A192F/FFFFFF?text=Higienizacao+Completa'"
+                             alt="Higienização Profunda de Evaporadora" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <span class="inline-block px-3 py-1 rounded-lg bg-emerald-50 text-emerald-600 text-xs font-bold uppercase mb-2">Higienização</span>
+                        <h3 class="font-heading font-bold text-navy-900 text-base">Limpeza Bactericida com Bolsa Coletora</h3>
+                        <p class="text-slate-500 text-xs mt-1">Remoção completa de fungos e biofilme da serpentina e turbina sem sujar a parede.</p>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="gallery-item group relative bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200/60 cursor-pointer"
+                     data-category="manutencao"
+                     onclick="abrirModalGaleria(this)">
+                    <div class="aspect-[4/3] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.src='https://placehold.co/800x600/0A192F/FFFFFF?text=Manutencao+Preventiva'"
+                             alt="Manutenção em Condensadoras Comerciais" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <span class="inline-block px-3 py-1 rounded-lg bg-amber-50 text-amber-600 text-xs font-bold uppercase mb-2">Manutenção</span>
+                        <h3 class="font-heading font-bold text-navy-900 text-base">Aferição de Pressão e Carga R410A</h3>
+                        <p class="text-slate-500 text-xs mt-1">Teste de superaquecimento, medição de corrente elétrica e balanceamento térmico.</p>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="gallery-item group relative bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200/60 cursor-pointer"
+                     data-category="instalacao"
+                     onclick="abrirModalGaleria(this)">
+                    <div class="aspect-[4/3] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.src='https://placehold.co/800x600/0A192F/FFFFFF?text=Climatizacao+Sala'"
+                             alt="Climatização de Sala Integrada" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <span class="inline-block px-3 py-1 rounded-lg bg-ice-50 text-ice-600 text-xs font-bold uppercase mb-2">Instalação</span>
+                        <h3 class="font-heading font-bold text-navy-900 text-base">Projeto Residencial 24.000 BTUs</h3>
+                        <p class="text-slate-500 text-xs mt-1">Dimensionamento térmico preciso para sala integrada com distribuição uniforme do ar.</p>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="gallery-item group relative bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200/60 cursor-pointer"
+                     data-category="manutencao"
+                     onclick="abrirModalGaleria(this)">
+                    <div class="aspect-[4/3] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.src='https://placehold.co/800x600/0A192F/FFFFFF?text=Diagnostico+Eletronico'"
+                             alt="Diagnóstico de Placa Eletrônica Inverter" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <span class="inline-block px-3 py-1 rounded-lg bg-amber-50 text-amber-600 text-xs font-bold uppercase mb-2">Manutenção</span>
+                        <h3 class="font-heading font-bold text-navy-900 text-base">Diagnóstico Eletrônico e Sensores</h3>
+                        <p class="text-slate-500 text-xs mt-1">Solução definitiva para códigos de erro e falhas de comunicação em unidades Inverter.</p>
+                    </div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="gallery-item group relative bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200/60 cursor-pointer"
+                     data-category="higienizacao"
+                     onclick="abrirModalGaleria(this)">
+                    <div class="aspect-[4/3] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.src='https://placehold.co/800x600/0A192F/FFFFFF?text=Manutencao+Comercial'"
+                             alt="Higienização e Manutenção Comercial" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <span class="inline-block px-3 py-1 rounded-lg bg-emerald-50 text-emerald-600 text-xs font-bold uppercase mb-2">Higienização</span>
+                        <h3 class="font-heading font-bold text-navy-900 text-base">Manutenção Preventiva Comercial</h3>
+                        <p class="text-slate-500 text-xs mt-1">Higienização de filtros, drenos e condensadora garantindo qualidade do ar e baixo consumo.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Banner Instagram -->
+            <div class="mt-12 bg-gradient-to-r from-navy-900 via-navy-800 to-navy-900 rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 border border-white/10 shadow-xl">
+                <div class="flex items-center gap-4 text-center sm:text-left flex-col sm:flex-row">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-tr from-amber-500 via-pink-500 to-purple-600 flex items-center justify-center text-white text-2xl shrink-0 shadow-lg">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-heading font-bold text-white text-lg">Acompanhe nosso dia a dia no Instagram</h3>
+                        <p class="text-slate-300 text-sm">Veja vídeos de instalações, antes e depois de higienizações e dicas de economia em <strong class="text-ice-400">@refrigeracaomts</strong></p>
+                    </div>
+                </div>
+                <a href="https://www.instagram.com/refrigeracaomts/" target="_blank" rel="noopener noreferrer"
+                   class="w-full sm:w-auto text-center px-6 py-3.5 rounded-xl bg-white text-navy-900 font-bold text-sm hover:bg-ice-400 hover:text-white transition shrink-0">
+                    Seguir @refrigeracaomts
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SEÇÃO DE AVALIAÇÕES DO GOOGLE -->
+    <section id="avaliacoes" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Cabeçalho + Badge Google Oficial Estilizado -->
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-8 mb-14">
+                <div class="max-w-2xl">
+                    <span class="text-ice-600 font-bold text-sm uppercase tracking-wider">Reputação Comprovada</span>
+                    <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy-900 mt-2 mb-3">
+                        O que nossos clientes dizem no Google
+                    </h2>
+                    <p class="text-slate-600 text-base">
+                        A satisfação de cada cliente é o nosso maior cartão de visitas. Confira a experiência de quem já contratou a MTS Refrigeração.
+                    </p>
+                </div>
+
+                <!-- Card Google Reviews Summary -->
+                <div class="bg-surface border border-slate-200/90 rounded-3xl p-6 flex flex-col sm:flex-row items-center gap-6 shadow-sm">
+                    <div class="flex items-center gap-4">
+                        <!-- Ícone G do Google em SVG -->
+                        <div class="w-14 h-14 rounded-2xl bg-white shadow-sm border border-slate-100 flex items-center justify-center shrink-0">
+                            <svg class="w-8 h-8" viewBox="0 0 24 24">
+                                <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+                                <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.22 1.18-3.24 0-5.99-2.19-6.97-5.13H1.02v3.14C3.05 21.2 7.24 24 12 24z"/>
+                                <path fill="#FBBC05" d="M5.03 14.04c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.18H1.02C.37 7.47 0 8.93 0 10.48s.37 3.01 1.02 4.3l4.01-3.14z"/>
+                                <path fill="#EA4335" d="M12 4.75c1.79 0 3.41.62 4.68 1.82l3.51-3.51C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.8 1.02 6.82l4.01 3.14c.98-2.94 3.73-5.21 6.97-5.21z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-2">
+                                <span class="font-heading font-extrabold text-3xl text-navy-900">5.0</span>
+                                <div class="flex text-amber-400 text-sm">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <p class="text-xs font-semibold text-slate-500 mt-0.5">Excelente no Google Avaliações</p>
+                        </div>
+                    </div>
+
+                    <a href="https://www.google.com/searchviewer/10?sca_esv=4209ef7912207ba1&udm=local&biw=2071&bih=1092&output=search&svid=CCYSESoPCg0vZy8xMXZkMzJmbWcwGAo&sa=X&ved=2ahUKEwiNiue96smYAxUKpZUCHaVgKNoQ1t4PegQIHhAK" 
+                       target="_blank" rel="noopener noreferrer"
+                       class="w-full sm:w-auto text-center px-5 py-3 rounded-xl bg-navy-900 hover:bg-ice-600 text-white font-semibold text-xs sm:text-sm transition shadow-md">
+                        Ver ou Avaliar no Google
+                    </a>
+                </div>
+            </div>
+
+            <!-- Grid de Depoimentos -->
+            <div class="grid md:grid-cols-3 gap-6">
+                
+                <!-- Depoimento 1 -->
+                <div class="bg-surface p-7 rounded-3xl border border-slate-200/70 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex text-amber-400 text-sm gap-0.5">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="text-xs text-slate-400 font-medium">Avaliação Google</span>
+                        </div>
+                        <p class="text-slate-700 text-sm leading-relaxed italic">
+                            "Excelente profissional! Chegou no horário combinado, instalou dois aparelhos Split Inverter com muito capricho, usou bomba de vácuo e deixou tudo impecavelmente limpo. Super recomendo!"
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 mt-6 pt-4 border-t border-slate-200/70">
+                        <div class="w-10 h-10 rounded-full bg-navy-900 text-ice-400 font-bold flex items-center justify-center text-sm">
+                            RC
+                        </div>
+                        <div>
+                            <p class="font-bold text-navy-900 text-sm">Ricardo Carvalho</p>
+                            <p class="text-xs text-slate-500">Instalação Split Inverter</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Depoimento 2 -->
+                <div class="bg-surface p-7 rounded-3xl border border-slate-200/70 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex text-amber-400 text-sm gap-0.5">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="text-xs text-slate-400 font-medium">Avaliação Google</span>
+                        </div>
+                        <p class="text-slate-700 text-sm leading-relaxed italic">
+                            "Fiz a higienização completa dos aparelhos aqui de casa e a diferença é absurda! O ar voltou a gelar muito mais rápido e sem cheiro nenhum. Preço justo e atendimento nota 10."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 mt-6 pt-4 border-t border-slate-200/70">
+                        <div class="w-10 h-10 rounded-full bg-ice-600 text-white font-bold flex items-center justify-center text-sm">
+                            FM
+                        </div>
+                        <div>
+                            <p class="font-bold text-navy-900 text-sm">Fernanda Mendes</p>
+                            <p class="text-xs text-slate-500">Higienização Profunda</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Depoimento 3 -->
+                <div class="bg-surface p-7 rounded-3xl border border-slate-200/70 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex text-amber-400 text-sm gap-0.5">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="text-xs text-slate-400 font-medium">Avaliação Google</span>
+                        </div>
+                        <p class="text-slate-700 text-sm leading-relaxed italic">
+                            "Outro técnico tinha condenado a placa do meu ar-condicionado. A MTS Refrigeração avaliou com calma, identificou o sensor com defeito e resolveu na hora por uma fração do valor. Honestidade total!"
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 mt-6 pt-4 border-t border-slate-200/70">
+                        <div class="w-10 h-10 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center text-sm">
+                            AS
+                        </div>
+                        <div>
+                            <p class="font-bold text-navy-900 text-sm">André Souza</p>
+                            <p class="text-xs text-slate-500">Manutenção Corretiva</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO DE CONTATO E GERADOR RÁPIDO DE ORÇAMENTO -->
+    <section id="contato" class="py-20 lg:py-28 bg-navy-900 relative overflow-hidden">
+        <!-- Detalhe Decorativo -->
+        <div class="absolute top-0 right-0 w-96 h-96 bg-ice-500/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Informações de Contato -->
+                <div class="lg:col-span-5 text-white">
+                    <span class="text-ice-400 font-bold text-sm uppercase tracking-wider">Atendimento Rápido</span>
+                    <h2 class="font-heading font-extrabold text-3xl sm:text-4xl mt-2 mb-4">
+                        Solicite seu Orçamento pelo WhatsApp
+                    </h2>
+                    <p class="text-slate-300 text-base leading-relaxed mb-8">
+                        Preencha os detalhes ao lado para gerar automaticamente uma mensagem estruturada. Nossa equipe técnica responderá rapidamente com valores e disponibilidade de agenda.
+                    </p>
+
+                    <div class="space-y-4">
+                        <!-- Card WhatsApp -->
+                        <button onclick="abrirWhatsAppDireto('Olá MTS Refrigeração! Gostaria de falar com um técnico.')" 
+                                class="w-full text-left bg-white/5 hover:bg-white/10 border border-white/10 p-4 rounded-2xl flex items-center gap-4 transition cursor-pointer">
+                            <div class="w-12 h-12 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-2xl shrink-0">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-400 font-medium">WhatsApp Comercial</p>
+                                <p class="font-bold text-white text-base" id="display-whatsapp-phone">(21) 99999-9999</p>
+                            </div>
+                        </button>
+
+                        <!-- Card Instagram -->
+                        <a href="https://www.instagram.com/refrigeracaomts/" target="_blank" rel="noopener noreferrer"
+                           class="bg-white/5 hover:bg-white/10 border border-white/10 p-4 rounded-2xl flex items-center gap-4 transition">
+                            <div class="w-12 h-12 rounded-xl bg-pink-500/20 text-pink-400 flex items-center justify-center text-2xl shrink-0">
+                                <i class="fa-brands fa-instagram"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-400 font-medium">Portfólio no Instagram</p>
+                                <p class="font-bold text-white text-base">@refrigeracaomts</p>
+                            </div>
+                        </a>
+
+                        <!-- Card Google -->
+                        <a href="https://www.google.com/searchviewer/10?sca_esv=4209ef7912207ba1&udm=local&biw=2071&bih=1092&output=search&svid=CCYSESoPCg0vZy8xMXZkMzJmbWcwGAo&sa=X&ved=2ahUKEwiNiue96smYAxUKpZUCHaVgKNoQ1t4PegQIHhAK" 
+                           target="_blank" rel="noopener noreferrer"
+                           class="bg-white/5 hover:bg-white/10 border border-white/10 p-4 rounded-2xl flex items-center gap-4 transition">
+                            <div class="w-12 h-12 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center text-2xl shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-slate-400 font-medium">Google Meu Negócio</p>
+                                <p class="font-bold text-white text-base">Perfil Verificado 5.0 Estrelas</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Formulário Gerador de Orçamento -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-2xl">
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="w-10 h-10 rounded-xl bg-ice-50 text-ice-600 flex items-center justify-center text-lg">
+                                <i class="fa-solid fa-calculator"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-heading font-bold text-xl text-navy-900">Gerador Rápido de Orçamento</h3>
+                                <p class="text-slate-500 text-xs">Envio direto sem burocracia</p>
+                            </div>
+                        </div>
+
+                        <form id="quote-form" class="space-y-5">
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <!-- Nome -->
+                                <div>
+                                    <label for="cliente-nome" class="block text-xs font-bold uppercase text-slate-600 mb-2">Seu Nome</label>
+                                    <input type="text" id="cliente-nome" required placeholder="Ex: João Silva"
+                                           class="w-full px-4 py-3.5 rounded-xl bg-surface border border-slate-200 text-navy-900 text-sm focus:outline-none focus:border-ice-500 focus:ring-2 focus:ring-ice-500/20 transition">
+                                </div>
+
+                                <!-- Bairro / Cidade -->
+                                <div>
+                                    <label for="cliente-local" class="block text-xs font-bold uppercase text-slate-600 mb-2">Bairro / Cidade</label>
+                                    <input type="text" id="cliente-local" required placeholder="Ex: Centro, Itaboraí"
+                                           class="w-full px-4 py-3.5 rounded-xl bg-surface border border-slate-200 text-navy-900 text-sm focus:outline-none focus:border-ice-500 focus:ring-2 focus:ring-ice-500/20 transition">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <!-- Tipo de Serviço -->
+                                <div>
+                                    <label for="tipo-servico" class="block text-xs font-bold uppercase text-slate-600 mb-2">Serviço Desejado</label>
+                                    <select id="tipo-servico" 
+                                            class="w-full px-4 py-3.5 rounded-xl bg-surface border border-slate-200 text-navy-900 text-sm focus:outline-none focus:border-ice-500 focus:ring-2 focus:ring-ice-500/20 transition">
+                                        <option value="Instalação de Ar-Condicionado">Instalação de Ar-Condicionado</option>
+                                        <option value="Higienização e Limpeza Profunda">Higienização e Limpeza Profunda</option>
+                                        <option value="Manutenção Preventiva / Corretiva">Manutenção Preventiva / Corretiva</option>
+                                        <option value="Recarga de Gás / Teste de Vazamento">Recarga de Gás / Teste de Vazamento</option>
+                                        <option value="Infraestrutura / Pré-Instalação em Obra">Infraestrutura / Pré-Instalação</option>
+                                        <option value="Contrato de Manutenção / PMOC">Contrato de Manutenção (PMOC)</option>
+                                        <option value="Outro Serviço">Outro Serviço</option>
+                                    </select>
+                                </div>
+
+                                <!-- Capacidade / Tipo de Aparelho -->
+                                <div>
+                                    <label for="tipo-aparelho" class="block text-xs font-bold uppercase text-slate-600 mb-2">Capacidade / Modelo</label>
+                                    <select id="tipo-aparelho" 
+                                            class="w-full px-4 py-3.5 rounded-xl bg-surface border border-slate-200 text-navy-900 text-sm focus:outline-none focus:border-ice-500 focus:ring-2 focus:ring-ice-500/20 transition">
+                                        <option value="Split 9.000 ou 12.000 BTUs">Split 9.000 ou 12.000 BTUs</option>
+                                        <option value="Split 18.000 ou 24.000 BTUs">Split 18.000 ou 24.000 BTUs</option>
+                                        <option value="Split 30.000 a 36.000 BTUs">Split 30.000 a 36.000 BTUs</option>
+                                        <option value="Cassete / Piso-Teto (36k a 60k BTUs)">Cassete / Piso-Teto (36k a 60k BTUs)</option>
+                                        <option value="Múltiplos Aparelhos">Múltiplos Aparelhos</option>
+                                        <option value="Não sei informar / Preciso de avaliação">Não sei informar / Avaliar no local</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <!-- Observações -->
+                            <div>
+                                <label for="observacoes" class="block text-xs font-bold uppercase text-slate-600 mb-2">Detalhes Adicionais (Opcional)</label>
+                                <textarea id="observacoes" rows="3" placeholder="Ex: Aparelho novo na caixa, tubulação já passada ou aparelho parou de gelar..."
+                                          class="w-full px-4 py-3 rounded-xl bg-surface border border-slate-200 text-navy-900 text-sm focus:outline-none focus:border-ice-500 focus:ring-2 focus:ring-ice-500/20 transition"></textarea>
+                            </div>
+
+                            <!-- Botão Enviar -->
+                            <button type="submit" 
+                                    class="w-full flex items-center justify-center gap-3 bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-base py-4 px-6 rounded-2xl shadow-lg shadow-emerald-500/25 transition-all hover:-translate-y-0.5 cursor-pointer">
+                                <i class="fa-brands fa-whatsapp text-2xl"></i>
+                                <span>Enviar Orçamento para o WhatsApp</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer class="bg-[#06101E] text-slate-400 pt-16 pb-10 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+                
+                <!-- Marca -->
+                <div class="lg:col-span-2">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-ice-500 flex items-center justify-center text-white">
+                            <i class="fa-solid fa-snowflake text-lg"></i>
+                        </div>
+                        <span class="font-heading font-extrabold text-xl text-white">
+                            MTS <span class="text-ice-400">Refrigeração</span>
+                        </span>
+                    </div>
+                    <p class="text-sm text-slate-400 max-w-md leading-relaxed mb-6">
+                        Excelência técnica em climatização residencial e comercial. Instalação, higienização bactericida e manutenção com foco em durabilidade, eficiência energética e conforto térmico.
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <a href="https://www.instagram.com/refrigeracaomts/" target="_blank" rel="noopener noreferrer" aria-label="Instagram MTS Refrigeração"
+                           class="w-10 h-10 rounded-xl bg-white/5 hover:bg-pink-600 text-white flex items-center justify-center transition">
+                            <i class="fa-brands fa-instagram text-lg"></i>
+                        </a>
+                        <button onclick="abrirWhatsAppDireto('Olá MTS Refrigeração!')" aria-label="WhatsApp MTS Refrigeração"
+                                class="w-10 h-10 rounded-xl bg-white/5 hover:bg-emerald-600 text-white flex items-center justify-center transition cursor-pointer">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                        </button>
+                        <a href="https://www.google.com/searchviewer/10?sca_esv=4209ef7912207ba1&udm=local&biw=2071&bih=1092&output=search&svid=CCYSESoPCg0vZy8xMXZkMzJmbWcwGAo&sa=X&ved=2ahUKEwiNiue96smYAxUKpZUCHaVgKNoQ1t4PegQIHhAK" 
+                           target="_blank" rel="noopener noreferrer" aria-label="Avaliações Google"
+                           class="w-10 h-10 rounded-xl bg-white/5 hover:bg-amber-500 text-white flex items-center justify-center transition">
+                            <i class="fa-brands fa-google text-base"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Links Rápidos -->
+                <div>
+                    <h4 class="font-heading font-bold text-white text-sm uppercase tracking-wider mb-4">Navegação</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#inicio" class="hover:text-ice-400 transition">Início</a></li>
+                        <li><a href="#servicos" class="hover:text-ice-400 transition">Serviços</a></li>
+                        <li><a href="#galeria" class="hover:text-ice-400 transition">Galeria de Serviços</a></li>
+                        <li><a href="#avaliacoes" class="hover:text-ice-400 transition">Avaliações Google</a></li>
+                        <li><a href="#contato" class="hover:text-ice-400 transition">Solicitar Orçamento</a></li>
+                    </ul>
+                </div>
+
+                <!-- Horário de Atendimento -->
+                <div>
+                    <h4 class="font-heading font-bold text-white text-sm uppercase tracking-wider mb-4">Atendimento</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li class="flex items-center gap-2">
+                            <i class="fa-regular fa-clock text-ice-400"></i>
+                            <span>Seg a Sex: 08:00 às 18:00</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fa-regular fa-clock text-ice-400"></i>
+                            <span>Sábado: 08:00 às 14:00</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-emerald-400 font-medium pt-1">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <span>Orçamentos Online 24h</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Copyright & Nota de Edição -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>&copy; <span id="current-year"></span> MTS Refrigeração (@refrigeracaomts). Todos os direitos reservados.</p>
+                <p class="text-slate-600">
+                    <i class="fa-solid fa-code mr-1"></i> Dica: Edite a variável <code class="text-slate-400">CONFIG_EMPRESA.whatsappNumero</code> no topo do HTML para atualizar o WhatsApp.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÃO FLUTUANTE DO WHATSAPP -->
+    <div class="fixed bottom-6 right-6 z-40 flex items-center gap-3 group">
+        <!-- Tooltip -->
+        <div class="hidden sm:block bg-navy-900 text-white text-xs font-bold px-4 py-2.5 rounded-xl shadow-xl border border-white/10 opacity-95 group-hover:scale-105 transition-transform">
+            Fale conosco agora!
+        </div>
+        
+        <button onclick="abrirWhatsAppDireto('Olá MTS Refrigeração! Vim pelo site e gostaria de um atendimento.')" 
+                aria-label="Fale conosco no WhatsApp"
+                class="w-15 h-15 w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white flex items-center justify-center shadow-2xl whatsapp-pulse transition-transform hover:scale-110 cursor-pointer">
+            <i class="fa-brands fa-whatsapp text-3xl sm:text-4xl"></i>
+        </button>
+    </div>
+
+    <!-- MODAL DA GALERIA (LIGHTBOX) -->
+    <div id="gallery-modal" class="fixed inset-0 z-50 hidden bg-navy-900/95 backdrop-blur-md flex items-center justify-center p-4" onclick="fecharModalGaleria(event)">
+        <div class="relative max-w-3xl w-full bg-navy-800 border border-white/15 rounded-3xl overflow-hidden shadow-2xl" onclick="event.stopPropagation()">
+            <button onclick="fecharModalGaleria()" aria-label="Fechar imagem"
+                    class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-navy-900/80 text-white hover:bg-ice-500 flex items-center justify-center transition cursor-pointer">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            <img id="modal-img" src="" alt="Ampliação do serviço" class="w-full max-h-[70vh] object-cover">
+            <div class="p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <span id="modal-tag" class="inline-block px-3 py-1 rounded-lg bg-ice-500/20 text-ice-400 text-xs font-bold uppercase mb-1"></span>
+                    <h3 id="modal-title" class="font-heading font-bold text-white text-lg"></h3>
+                    <p id="modal-desc" class="text-slate-300 text-sm mt-1"></p>
+                </div>
+                <button id="modal-cta" class="shrink-0 inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-sm px-5 py-3 rounded-xl transition cursor-pointer">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Orçar Igual</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCRIPTS INTERATIVOS -->
+    <script>
+        // Atualiza ano no rodapé e número de exibição
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+        const phoneDisplay = document.getElementById('display-whatsapp-phone');
+        if (phoneDisplay && typeof CONFIG_EMPRESA !== 'undefined') {
+            phoneDisplay.textContent = CONFIG_EMPRESA.whatsappExibicao;
+        }
+
+        // Controle do Menu Mobile
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Função Central de Envio para WhatsApp
+        function abrirWhatsAppDireto(mensagem) {
+            const numero = CONFIG_EMPRESA.whatsappNumero.replace(/\D/g, '');
+            const textoCodificado = encodeURIComponent(mensagem);
+            const url = `https://wa.me/${numero}?text=${textoCodificado}`;
+            window.open(url, '_blank', 'noopener,noreferrer');
+        }
+
+        // Preenche automaticamente o formulário ao clicar em um card de serviço
+        function solicitarServicoRapido(nomeServico) {
+            const selectServico = document.getElementById('tipo-servico');
+            for (let i = 0; i < selectServico.options.length; i++) {
+                if (selectServico.options[i].value.toLowerCase().includes(nomeServico.toLowerCase().split(' ')[0])) {
+                    selectServico.selectedIndex = i;
+                    break;
+                }
+            }
+            document.getElementById('contato').scrollIntoView({ behavior: 'smooth' });
+            setTimeout(() => {
+                document.getElementById('cliente-nome').focus();
+            }, 600);
+        }
+
+        // Manipulador do Formulário de Orçamento
+        document.getElementById('quote-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const nome = document.getElementById('cliente-nome').value.trim();
+            const local = document.getElementById('cliente-local').value.trim();
+            const servico = document.getElementById('tipo-servico').value;
+            const aparelho = document.getElementById('tipo-aparelho').value;
+            const obs = document.getElementById('observacoes').value.trim();
+
+            let mensagem = `Olá *MTS Refrigeração*! Gostaria de solicitar um orçamento:\n\n`;
+            mensagem += `*Nome:* ${nome}\n`;
+            mensagem += `*Local:* ${local}\n`;
+            mensagem += `*Serviço:* ${servico}\n`;
+            mensagem += `*Aparelho:* ${aparelho}\n`;
+            if (obs) {
+                mensagem += `*Detalhes:* ${obs}\n`;
+            }
+            mensagem += `\nAguardo retorno. Obrigado!`;
+
+            abrirWhatsAppDireto(mensagem);
+        });
+
+        // Filtros da Galeria
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Atualiza estado visual dos botões
+                filterButtons.forEach(b => {
+                    b.classList.remove('bg-navy-900', 'text-white', 'shadow-md');
+                    b.classList.add('bg-white', 'text-slate-600', 'border', 'border-slate-200');
+                });
+                btn.classList.remove('bg-white', 'text-slate-600', 'border', 'border-slate-200');
+                btn.classList.add('bg-navy-900', 'text-white', 'shadow-md');
+
+                const filter = btn.getAttribute('data-filter');
+
+                galleryItems.forEach(item => {
+                    if (filter === 'todos' || item.getAttribute('data-category') === filter) {
+                        item.classList.remove('hidden');
+                    } else {
+                        item.classList.add('hidden');
+                    }
+                });
+            });
+        });
+
+        // Modal Lightbox da Galeria
+        const modal = document.getElementById('gallery-modal');
+        const modalImg = document.getElementById('modal-img');
+        const modalTag = document.getElementById('modal-tag');
+        const modalTitle = document.getElementById('modal-title');
+        const modalDesc = document.getElementById('modal-desc');
+        const modalCta = document.getElementById('modal-cta');
+
+        function abrirModalGaleria(cardElement) {
+            const img = cardElement.querySelector('img').src;
+            const tag = cardElement.querySelector('span').textContent;
+            const title = cardElement.querySelector('h3').textContent;
+            const desc = cardElement.querySelector('p').textContent;
+
+            modalImg.src = img;
+            modalTag.textContent = tag;
+            modalTitle.textContent = title;
+            modalDesc.textContent = desc;
+
+            modalCta.onclick = () => {
+                abrirWhatsAppDireto(`Olá MTS Refrigeração! Vi o serviço "${title}" no portfólio do site e gostaria de um orçamento parecido.`);
+            };
+
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function fecharModalGaleria() {
+            modal.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        // Fechar modal com tecla ESC
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+                fecharModalGaleria();
+            }
+        });
+    </script>
+</body>
+</html>
